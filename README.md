@@ -49,7 +49,9 @@ To view this project locally:
 
    ## Website Preview
    ![HomeScreen](https://github.com/user-attachments/assets/35f0683b-055d-448e-b49e-d8591dfd997c)
+   Home Screen
    ![ShoppingPage1](https://github.com/user-attachments/assets/531ab13c-bc94-4860-ba76-224a50e23b92)
+   Shopping Page
    ![EndPage](https://github.com/user-attachments/assets/5a7b6812-3beb-4840-a516-f689bbc1933e)
 
    
