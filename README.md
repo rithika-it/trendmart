@@ -48,7 +48,10 @@ To view this project locally:
    Open index.html in your preferred web browser.
 
    ## Website Preview
-   ![Screenshot](screenshot.png)
+   ![HomeScreen](https://github.com/user-attachments/assets/35f0683b-055d-448e-b49e-d8591dfd997c)
+   ![ShoppingPage1](https://github.com/user-attachments/assets/531ab13c-bc94-4860-ba76-224a50e23b92)
+   ![EndPage](https://github.com/user-attachments/assets/5a7b6812-3beb-4840-a516-f689bbc1933e)
+
    
 📝 **Internship Details**
  * Program: RISE 4.0 Internship Web Development
