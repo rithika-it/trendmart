@@ -46,6 +46,9 @@ To view this project locally:
 
  * Open the site:
    Open index.html in your preferred web browser.
+
+   ## Website Preview
+   ![Screenshot](screenshot.png)
    
 📝 **Internship Details**
  * Program: RISE 4.0 Internship Web Development
